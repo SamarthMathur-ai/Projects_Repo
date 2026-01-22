@@ -1,0 +1,6 @@
+[submodule "Daily-Data-Science"]
+	path = Daily-Data-Science
+	url = https://github.com/SamarthMathur-ai/Daily-Data-Science.git
+[submodule "Project-1-Billing-System"]
+	path = Project-1-Billing-System
+	url = https://github.com/SamarthMathur-ai/Project-1-Billing-System-.git
