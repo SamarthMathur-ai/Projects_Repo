@@ -4,3 +4,9 @@
 [submodule "Project-1-Billing-System"]
 	path = Project-1-Billing-System
 	url = https://github.com/SamarthMathur-ai/Project-1-Billing-System-.git
+[submodule "Note_App"]
+	path = Note_App
+	url = https://github.com/SamarthMathur-ai/Note_App.git
+[submodule "My-Portfolio-Website"]
+	path = My-Portfolio-Website
+	url = https://github.com/SamarthMathur-ai/My-Portfolio-Website.git
